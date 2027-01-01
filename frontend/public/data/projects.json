@@ -1,0 +1,76 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": "ef5abee8-096d-455d-ac8d-73003d26726e",
+      "name": "Loan Default Risk Prediction – Machine Learning Project",
+      "category": "Machine Learning",
+      "short_description": "Built a Random Forest model to identify high-risk loan applicants using 45,000 records, achieving 0.856 ROC-AUC and improving default recall from 58% to 78% via threshold tuning.",
+      "detailed_description": "Built a Random Forest classification model to identify high-risk loan applicants using a dataset of 45,000 records.\n\nIn imbalanced credit risk problems, threshold optimization is significantly more meaningful than raw accuracy. By tuning classification decision thresholds, the model substantially increased detection of defaulting applicants while preserving strong discriminative power.",
+      "technologies": "Python, Scikit-learn, Pandas, Matplotlib, Random Forest",
+      "objectives": "Identify high-risk loan applicants from 45,000 credit records and optimize decision thresholds to maximize default detection in an imbalanced lending dataset.",
+      "findings": "• ROC-AUC: 0.856\n• PR-AUC: 0.76\n• Improved default recall from 58% → 78% via threshold tuning\n• Key Insight: In imbalanced credit risk problems, threshold optimization is more meaningful than accuracy.",
+      "completion_date": "2026",
+      "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+      "github_url": null,
+      "demo_url": null,
+      "created_at": "2027-01-01 13:42:06",
+      "display_order": 1,
+      "files": []
+    },
+    {
+      "id": "17f81687-4a80-4a03-9afb-996cf7e4686d",
+      "name": "Impact of Academic and Lifestyle Factors on Student Final Mathematics Grades",
+      "category": "Statistical Modelling",
+      "short_description": "Empirical statistical modeling study (STAT 31631) on the UCI Student Performance dataset predicting final Mathematics grades and rigorously evaluating MLR assumptions.",
+      "detailed_description": "STAT 31631 - Statistical Modelling, Department of Statistics & Computer Science, University of Kelaniya (Academic Year 2023/2024).\r\n\r\nUsing the UCI Student Performance dataset (Cortez & Silva, 2008), Group 03 conducted an empirical study to predict final Mathematics grades (G3) using prior academic history (G1, G2, failures), demographic factors, family background, and lifestyle habits.",
+      "technologies": "R, Statistical Modelling, Multiple Linear Regression, Box-Cox Transformation, Hypothesis Testing",
+      "objectives": "Predict final Mathematics grades (G3) across Forward, Backward, and Stepwise variable selection methods, and rigorously validate Multiple Linear Regression assumptions through diagnostic testing and data transformations.",
+      "findings": "• Prior academic performance (G1, G2) and past failures were consistently selected as the strongest predictors across Forward, Backward, and Stepwise selection.\r\n• High R-squared (0.8547 initial MLR; 0.8853 Box-Cox) did not guarantee a valid model: residual diagnostics revealed non-normality (Shapiro-Wilk p < 0.001), heteroscedasticity (Breusch-Pagan), and positive autocorrelation (Durbin-Watson).\r\n• Square-root, cube-root, logarithmic, and Box-Cox transformations failed to resolve all core MLR assumption violations simultaneously, confirming MLR is unsuitable for bounded grade distributions.\r\n• Recommendation: Prioritize diagnostic testing over R-squared and explore non-linear or Generalized Linear Models (GLMs).",
+      "completion_date": "Jul 2026 - Aug 2026",
+      "thumbnail": "projects/1798812191038-689040-1798811579715-412316-1792334691742-cropped.jpg",
+      "github_url": "",
+      "demo_url": "",
+      "created_at": "2027-01-01 13:42:06",
+      "display_order": 2,
+      "files": [
+        {
+          "id": 4,
+          "project_id": "17f81687-4a80-4a03-9afb-996cf7e4686d",
+          "filename": "projects/1798811579731-558116-Final_Report_Group_04.pdf",
+          "original_name": "Final_Report_Group_04.pdf",
+          "file_type": "pdf",
+          "file_size": 1933875,
+          "created_at": "2027-01-01 13:52:59"
+        }
+      ]
+    },
+    {
+      "id": "eb246a79-9cee-47f0-813b-c4d58ff57181",
+      "name": "The Overall Impact of the Non-Academic Strike on Students in the Faculty of Science, University of Kelaniya",
+      "category": "Data Analytics",
+      "short_description": "Stratified survey research across 1,884 Faculty of Science students (280 responses, 87.5% response rate) analyzed in IBM SPSS to evaluate academic continuity and student well-being.",
+      "detailed_description": "Conducted a comprehensive empirical study evaluating the academic, psychological, and recovery impacts of the non-academic strike on undergraduates in the Faculty of Science, University of Kelaniya.\r\n\r\nMethodology:\r\n• Survey Design & Validation: Developed a 33-question structured research instrument refined through pilot testing and reliability analysis (Cronbach’s Alpha).\r\n• Advanced Sampling: Employed stratified sampling with proportional allocation across a population of 1,884 students across Biological Science, Physical Science, MIT, and other degree programs.\r\n• Data Analysis: Utilized IBM SPSS Statistics to analyze 280 responses (87.5% response rate), focusing on demographic trends and Likert-scale sentiment analysis.",
+      "technologies": "IBM SPSS Statistics, Survey Design, Stratified Sampling, Cronbach’s Alpha, Likert-Scale Analysis",
+      "objectives": "Design a validated survey instrument, execute proportional stratified sampling across 1,884 students, and provide a data-driven framework for student-centered university crisis management.",
+      "findings": "• Academic Continuity: While device access was strong (88%), only 24% of students could maintain concentration during online lectures.\r\n• Psychological Well-being: 65% of students felt disconnected from the university community, and over 50% faced academic uncertainty.\r\n• Recovery Challenges: Accelerated academic calendars increased stress for 64% of the student body.\r\n• Outcome: Provided an evidence-based framework for more student-centered university crisis management.",
+      "completion_date": "Oct 2025 - Mar 2026",
+      "thumbnail": "projects/1798812210584-688780-1798811498511-290841-1774332285792-cropped.jpg",
+      "github_url": "",
+      "demo_url": "",
+      "created_at": "2027-01-01 13:42:06",
+      "display_order": 3,
+      "files": [
+        {
+          "id": 3,
+          "project_id": "eb246a79-9cee-47f0-813b-c4d58ff57181",
+          "filename": "projects/1798811498536-296854-Final_Report_STAT_edited.pdf",
+          "original_name": "Final Report STAT edited.pdf",
+          "file_type": "pdf",
+          "file_size": 962911,
+          "created_at": "2027-01-01 13:51:38"
+        }
+      ]
+    }
+  ]
+}

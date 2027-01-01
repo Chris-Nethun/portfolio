@@ -1,0 +1,104 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 11,
+      "name": "The Total Data Quality Framework",
+      "issuer": "University of Michigan",
+      "date_obtained": "May 2026",
+      "description": "Credential ID: WGONUKC5O6WZ",
+      "image_path": null,
+      "document_path": null,
+      "credential_url": "https://www.coursera.org/account/accomplishments/records/WGONUKC5O6WZ",
+      "display_order": 1
+    },
+    {
+      "id": 12,
+      "name": "Databases and SQL for Data Science with Python",
+      "issuer": "IBM",
+      "date_obtained": "Mar 2026",
+      "description": "Credential ID: N9CESX3HSLKB",
+      "image_path": null,
+      "document_path": null,
+      "credential_url": "https://www.coursera.org/account/accomplishments/records/N9CESX3HSLKB",
+      "display_order": 2
+    },
+    {
+      "id": 13,
+      "name": "Python Project for Data Science",
+      "issuer": "IBM",
+      "date_obtained": "Mar 2026",
+      "description": "Credential ID: SLDI0HSTZEAF",
+      "image_path": null,
+      "document_path": null,
+      "credential_url": "https://www.coursera.org/account/accomplishments/records/SLDI0HSTZEAF",
+      "display_order": 3
+    },
+    {
+      "id": 14,
+      "name": "Python for Data Science, AI & Development",
+      "issuer": "IBM",
+      "date_obtained": "Mar 2026",
+      "description": "Credential ID: KX59U0X8179U",
+      "image_path": null,
+      "document_path": null,
+      "credential_url": "https://www.coursera.org/account/accomplishments/records/KX59U0X8179U",
+      "display_order": 4
+    },
+    {
+      "id": 15,
+      "name": "Data Visualization and Dashboards with Excel and Cognos",
+      "issuer": "IBM",
+      "date_obtained": "Mar 2026",
+      "description": "Credential ID: 2MP7BANLKE7S",
+      "image_path": null,
+      "document_path": null,
+      "credential_url": "https://www.coursera.org/account/accomplishments/records/2MP7BANLKE7S",
+      "display_order": 5
+    },
+    {
+      "id": 16,
+      "name": "Power BI Fundamentals",
+      "issuer": "Corporate Finance Institute® (CFI)",
+      "date_obtained": "Dec 2025",
+      "description": "Credential ID: FN6B6WNJW18P",
+      "image_path": null,
+      "document_path": null,
+      "credential_url": "https://www.coursera.org/account/accomplishments/records/FN6B6WNJW18P",
+      "display_order": 6
+    },
+    {
+      "id": 17,
+      "name": "Excel Basics for Data Analysis",
+      "issuer": "IBM",
+      "date_obtained": "Oct 2025",
+      "description": "Credential ID: DSSLOJ39U0TL",
+      "image_path": null,
+      "document_path": null,
+      "credential_url": "https://www.coursera.org/account/accomplishments/records/DSSLOJ39U0TL",
+      "display_order": 7
+    },
+    {
+      "id": 18,
+      "name": "Introduction to Data Analytics",
+      "issuer": "IBM",
+      "date_obtained": "Oct 2025",
+      "description": "Credential ID: NP7Q1W05DWQN",
+      "image_path": null,
+      "document_path": "certifications/Coursera NP7Q1W05DWQN.pdf",
+      "credential_url": "https://www.coursera.org/account/accomplishments/records/NP7Q1W05DWQN",
+      "display_order": 8
+    },
+    {
+      "id": 19,
+      "name": "Python for Beginners",
+      "issuer": "University of Moratuwa",
+      "date_obtained": "Mar 2023",
+      "description": "Credential ID: wg1iH2rS3z",
+      "image_path": null,
+      "document_path": "certifications/Python_for_Beginners_E-Certificate.pdf",
+      "credential_url": "https://open.uom.lk/verify",
+      "display_order": 9
+    }
+  ]
+}

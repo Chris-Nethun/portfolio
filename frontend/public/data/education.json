@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 7,
+      "degree": "Bachelor of Science (BSc)",
+      "field": "Statistics | Computer Science | Pure Mathematics",
+      "university": "University of Kelaniya, Sri Lanka",
+      "start_year": "Mar 2024",
+      "end_year": "Feb 2027",
+      "description": "Third-year undergraduate focusing on Statistics, Computer Science, and Pure Mathematics, with applied research in Statistical Modelling, Survey Design, and Machine Learning.",
+      "coursework": "Statistical Modelling, Data Structures & Algorithms, Machine Learning, Database Management Systems, Probability & Statistics, Pure Mathematics",
+      "achievements": "Undergraduate",
+      "display_order": 1
+    },
+    {
+      "id": 8,
+      "degree": "Bachelor of Science (BSc) in Financial Engineering",
+      "field": "Financial Engineering & Business Intelligence Systems",
+      "university": "University of Colombo",
+      "start_year": "Jan 2024",
+      "end_year": "Jan 2027",
+      "description": "Undergraduate focusing on quantitative finance, risk modeling, econometrics, and data-driven business intelligence systems.",
+      "coursework": "Financial Engineering, Econometrics, Risk Modeling, Portfolio Optimization, Quantitative Analysis, Business Intelligence",
+      "achievements": "Undergraduate",
+      "display_order": 2
+    },
+    {
+      "id": 9,
+      "degree": "Secondary Education",
+      "field": "G.C.E. Advanced Level & Ordinary Level",
+      "university": "De Mazenod College",
+      "start_year": "Jan 2008",
+      "end_year": "Jan 2021",
+      "description": "Completed primary and secondary education at De Mazenod College, building a strong analytical foundation in Mathematics and Sciences.",
+      "coursework": "Combined Mathematics, Physics, Chemistry",
+      "achievements": "",
+      "display_order": 3
+    }
+  ]
+}

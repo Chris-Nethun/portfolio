@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": 1,
+    "name": "Chris Nethun",
+    "title": "Data Analytics | Data Science | ML",
+    "about": "Third-year Computer Science & Statistics undergraduate at the University of Kelaniya and Financial Engineering undergraduate at the University of Colombo, with a strong focus on Data Science and Machine Learning. Passionate about turning complex data into clear business insights. Currently seeking internship opportunities in Data Analytics and Data Science.",
+    "email": "nethunathukorala@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/chris-nethun",
+    "github": "https://github.com/Chris-Nethun",
+    "profile_image": "profiles/1797000755771-77074-profile-photo-cropped.jpg",
+    "cv_path": "cv/1796999492785-349239-cv_1_.pdf",
+    "hero_intro": "Third-year Computer Science & Statistics undergraduate at the University of Kelaniya and Financial Engineering undergraduate at the University of Colombo, focused on Data Science, Machine Learning, and turning complex data into clear business insights.",
+    "contact_message": "Currently seeking internship opportunities in Data Analytics and Data Science. Feel free to reach out for internships, collaborations, project inquiries, or data science discussions!",
+    "phone": "+94 78 660 9021",
+    "location": "Colombo, Western Province, Sri Lanka"
+  }
+}

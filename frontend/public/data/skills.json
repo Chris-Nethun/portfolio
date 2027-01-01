@@ -1,0 +1,306 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 1,
+      "name": "Programming Languages",
+      "display_order": 1,
+      "skills": [
+        {
+          "id": 1,
+          "category_id": 1,
+          "name": "Python",
+          "proficiency": 90,
+          "display_order": 1
+        },
+        {
+          "id": 2,
+          "category_id": 1,
+          "name": "R",
+          "proficiency": 85,
+          "display_order": 2
+        },
+        {
+          "id": 3,
+          "category_id": 1,
+          "name": "Java",
+          "proficiency": 80,
+          "display_order": 3
+        },
+        {
+          "id": 4,
+          "category_id": 1,
+          "name": "C#",
+          "proficiency": 75,
+          "display_order": 4
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Data Analytics & Visualization",
+      "display_order": 2,
+      "skills": [
+        {
+          "id": 43,
+          "category_id": 2,
+          "name": "R Studio",
+          "proficiency": 85,
+          "display_order": 0
+        },
+        {
+          "id": 5,
+          "category_id": 2,
+          "name": "Excel",
+          "proficiency": 90,
+          "display_order": 1
+        },
+        {
+          "id": 6,
+          "category_id": 2,
+          "name": "Power BI",
+          "proficiency": 85,
+          "display_order": 2
+        },
+        {
+          "id": 7,
+          "category_id": 2,
+          "name": "SQL",
+          "proficiency": 88,
+          "display_order": 3
+        },
+        {
+          "id": 8,
+          "category_id": 2,
+          "name": "Tableau",
+          "proficiency": 82,
+          "display_order": 4
+        },
+        {
+          "id": 26,
+          "category_id": 2,
+          "name": "IBM SPSS",
+          "proficiency": 86,
+          "display_order": 5
+        },
+        {
+          "id": 27,
+          "category_id": 2,
+          "name": "IBM Cognos",
+          "proficiency": 80,
+          "display_order": 6
+        },
+        {
+          "id": 28,
+          "category_id": 2,
+          "name": "DAX & Data Modeling",
+          "proficiency": 82,
+          "display_order": 7
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Data Science & Machine Learning",
+      "display_order": 3,
+      "skills": [
+        {
+          "id": 9,
+          "category_id": 3,
+          "name": "Pandas",
+          "proficiency": 90,
+          "display_order": 1
+        },
+        {
+          "id": 10,
+          "category_id": 3,
+          "name": "NumPy",
+          "proficiency": 88,
+          "display_order": 2
+        },
+        {
+          "id": 11,
+          "category_id": 3,
+          "name": "Scikit-learn",
+          "proficiency": 85,
+          "display_order": 3
+        },
+        {
+          "id": 12,
+          "category_id": 3,
+          "name": "SciPy",
+          "proficiency": 80,
+          "display_order": 4
+        },
+        {
+          "id": 13,
+          "category_id": 3,
+          "name": "Statistical Analysis",
+          "proficiency": 85,
+          "display_order": 5
+        },
+        {
+          "id": 14,
+          "category_id": 3,
+          "name": "Regression Analysis",
+          "proficiency": 85,
+          "display_order": 6
+        },
+        {
+          "id": 15,
+          "category_id": 3,
+          "name": "Time Series Analysis",
+          "proficiency": 82,
+          "display_order": 7
+        },
+        {
+          "id": 29,
+          "category_id": 3,
+          "name": "Matplotlib & Seaborn",
+          "proficiency": 85,
+          "display_order": 8
+        },
+        {
+          "id": 30,
+          "category_id": 3,
+          "name": "Data Quality & Warehousing",
+          "proficiency": 80,
+          "display_order": 9
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Full-Stack Web Development",
+      "display_order": 4,
+      "skills": [
+        {
+          "id": 32,
+          "category_id": 9,
+          "name": "HTML5",
+          "proficiency": 90,
+          "display_order": 1
+        },
+        {
+          "id": 33,
+          "category_id": 9,
+          "name": "CSS3",
+          "proficiency": 88,
+          "display_order": 2
+        },
+        {
+          "id": 34,
+          "category_id": 9,
+          "name": "JavaScript",
+          "proficiency": 88,
+          "display_order": 3
+        },
+        {
+          "id": 35,
+          "category_id": 9,
+          "name": "TypeScript",
+          "proficiency": 82,
+          "display_order": 4
+        },
+        {
+          "id": 36,
+          "category_id": 9,
+          "name": "React",
+          "proficiency": 86,
+          "display_order": 5
+        },
+        {
+          "id": 37,
+          "category_id": 9,
+          "name": "Tailwind CSS",
+          "proficiency": 88,
+          "display_order": 6
+        },
+        {
+          "id": 38,
+          "category_id": 9,
+          "name": "Node.js",
+          "proficiency": 84,
+          "display_order": 7
+        },
+        {
+          "id": 39,
+          "category_id": 9,
+          "name": "Express.js",
+          "proficiency": 84,
+          "display_order": 8
+        },
+        {
+          "id": 40,
+          "category_id": 9,
+          "name": "Vite",
+          "proficiency": 82,
+          "display_order": 9
+        },
+        {
+          "id": 41,
+          "category_id": 9,
+          "name": "SQLite",
+          "proficiency": 85,
+          "display_order": 10
+        },
+        {
+          "id": 42,
+          "category_id": 9,
+          "name": "REST APIs",
+          "proficiency": 85,
+          "display_order": 11
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Development Tools",
+      "display_order": 5,
+      "skills": [
+        {
+          "id": 16,
+          "category_id": 4,
+          "name": "Git/GitHub",
+          "proficiency": 85,
+          "display_order": 1
+        },
+        {
+          "id": 17,
+          "category_id": 4,
+          "name": "VS Code",
+          "proficiency": 90,
+          "display_order": 2
+        },
+        {
+          "id": 18,
+          "category_id": 4,
+          "name": "IntelliJ IDEA",
+          "proficiency": 80,
+          "display_order": 3
+        },
+        {
+          "id": 19,
+          "category_id": 4,
+          "name": "Jupyter Notebook",
+          "proficiency": 90,
+          "display_order": 4
+        },
+        {
+          "id": 20,
+          "category_id": 4,
+          "name": "Google Colab",
+          "proficiency": 88,
+          "display_order": 5
+        },
+        {
+          "id": 31,
+          "category_id": 4,
+          "name": "SQL Server",
+          "proficiency": 80,
+          "display_order": 6
+        }
+      ]
+    }
+  ]
+}

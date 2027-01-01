@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+
+# Environment secrets
+.env
+backend/.env
+frontend/.env
+
+# SQLite local database & WAL temp files (kept local for privacy; public data is exported to frontend/public/data/)
+backend/portfolio.db
+*.db-shm
+*.db-wal
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+WhatsApp Image*.jpg

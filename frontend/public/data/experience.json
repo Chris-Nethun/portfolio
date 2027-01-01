@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 3,
+      "title": "Mathematics Tutor",
+      "company": "Easy English Academy",
+      "location": "Sri Lanka",
+      "start_date": "Mar 2025",
+      "end_date": "Present",
+      "description": "Delivering structured mathematics instruction and problem-solving guidance, helping students build strong quantitative reasoning and analytical foundations.",
+      "display_order": 1
+    },
+    {
+      "id": 4,
+      "title": "Stores and Admin Assistant",
+      "company": "Iceman Distributors (Pvt) Ltd",
+      "location": "Sri Lanka",
+      "start_date": "Mar 2023",
+      "end_date": "May 2024",
+      "description": "Managed inventory records, stock coordination, and day-to-day administrative operations to support smooth distribution workflows.",
+      "display_order": 2
+    }
+  ]
+}
